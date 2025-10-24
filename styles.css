@@ -1,0 +1,250 @@
+body{
+    height: 100vh;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(242, 235, 235);
+}
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+main{
+    max-width: 750px;
+    width:70%;
+    height: 70vh;
+    max-height: 500px;
+    display: flex;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 1px 8px 8px rgba(0,0,0,0.2);
+    color: rgb(0, 0, 0);
+    position:relative;
+    background-color: rgb(255, 251, 251);
+}
+#img{
+    height: 100%;
+    width:45%;
+    background-image: url("https://images.pexels.com/photos/258196/pexels-photo-258196.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card{
+    width:55%;
+    height: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    position:relative;
+}
+.s{
+    width:100%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+
+}
+#img:hover{
+    transform:scale(1.02);
+    transition: ease-in-out  1s;
+}
+p{
+    font-size: 14px;
+}
+p:not(#p){
+    font-size: 12px;
+    text-align: center;
+}
+input{
+    width:95%;
+    max-width: 400px;
+    height: 45px;
+    border:none;
+    border-radius: 5px;
+    padding-left: 20px;
+    background-color: rgba(0, 0, 0);
+    outline: none;
+    color: white
+}
+a:nth-of-type(1){
+    font-size: 15px;
+    text-decoration: none;
+    color: orangered
+}
+#nbtn{
+    width: 90px;
+    border:none;
+    height: 40px;
+    padding:10px;
+    border-radius: 8px;
+    box-shadow: 1px 2px 8px rgba(0, 0, 0, 0.2);
+}
+.d{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+hr{
+    border-color: black;
+}
+h4{
+    text-align: center;
+}
+button:not(#close){
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 1px 2px 8px rgba(0, 0, 0, 0.2);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(0, 0, 0);
+    color:white;
+}
+.ways{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    width:96%
+}
+::placeholder{
+    color:rgba(255, 255, 255, 0.942);
+}
+#close{
+    position:absolute;
+    right:20px;
+    top: 10px;
+    border:none;
+    width:fit-content;
+    background-color: transparent;
+    z-index: 9;
+}
+button:hover{
+    cursor:pointer;
+    transform: scale(1.02);
+    transition: ease-in-out 2s;
+}
+#visual{
+    display: none;
+}
+#sup {
+   margin-top: 20px;
+}
+
+@media screen and (max-width:800px){
+
+    
+    main{
+        flex-direction: column;
+        
+    }
+    #img{
+            display: none;
+    }
+    .card{
+        width: 100%;
+        height: 100%;
+        flex-direction: row;
+        justify-content:space-between;
+    }
+    .s{
+        width:50%;
+        height: 100%;
+        
+    }
+    #p{
+        width:200px
+    }
+    .ways{
+        flex-direction: column;
+        margin-top: 10px;
+    }
+    .ss{
+        margin-top: 20px;
+        margin-right: 10px;
+    }
+
+    hr{display: none;}
+    #visual{
+        position: absolute;
+        bottom: 15px;
+        right: 15px;
+        display:block;
+    }
+    #close svg path{
+        fill: orangered
+    }
+        .d {
+            flex-direction: column;
+            gap: 20px;
+        }
+        #sup {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translate(-50%);
+        }
+}
+@media  screen and (max-width:650px){
+    main{
+        height: fit-content;
+    }
+        #p {
+            width: 90%
+        }
+         #visual{
+            display: none;
+         }
+        .card {
+            width: 100%;
+            height: 100%;
+            flex-direction: column;
+        }
+                .s {
+                    width: 100%;
+                    height: 50%;
+        
+                }
+                .ways {
+                    flex-direction: row;
+                }
+    
+
+    
+}
+@media screen and (max-width:512px) {
+    main {
+        height: fit-content;
+    }
+
+    .card {
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        text-align: center;
+        
+    }
+
+    .s {
+        width: 100%;
+        height: 50%;
+        align-items: center;
+
+    }
+        .ways {
+            flex-direction: column;
+        }
+        .ss{
+            margin: 0 auto 20px auto;
+
+        }
+
+}
